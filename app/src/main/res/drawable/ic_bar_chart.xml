@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- estadísticas (estilo Material Symbols Rounded, dibujado a mano). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M5,20 C4.45,20 4,19.55 4,19 V11 C4,10.45 4.45,10 5,10 H7 C7.55,10 8,10.45 8,11 V19 C8,19.55 7.55,20 7,20 Z M11,20 C10.45,20 10,19.55 10,19 V5 C10,4.45 10.45,4 11,4 H13 C13.55,4 14,4.45 14,5 V19 C14,19.55 13.55,20 13,20 Z M17,20 C16.45,20 16,19.55 16,19 V14 C16,13.45 16.45,13 17,13 H19 C19.55,13 20,13.45 20,14 V19 C20,19.55 19.55,20 19,20 Z" />
+</vector>

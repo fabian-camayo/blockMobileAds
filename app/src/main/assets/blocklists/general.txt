@@ -1,0 +1,34 @@
+# Escudo · Lista general: redes publicitarias y SDK de rastreo que usan muchas apps.
+# Siempre activa mientras el escudo esté encendido.
+# kind: ad
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 adnxs.com
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 applovin.com
+0.0.0.0 applvn.com
+0.0.0.0 unityads.unity3d.com
+0.0.0.0 ads.mopub.com
+0.0.0.0 adcolony.com
+0.0.0.0 chartboost.com
+0.0.0.0 inmobi.com
+0.0.0.0 vungle.com
+0.0.0.0 ironsrc.mobi
+0.0.0.0 supersonicads.com
+0.0.0.0 moatads.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 pubmatic.com
+0.0.0.0 openx.net
+# kind: tracker
+0.0.0.0 scorecardresearch.com
+0.0.0.0 crashlytics.com
+0.0.0.0 app.adjust.com
+0.0.0.0 appsflyer.com
+0.0.0.0 kochava.com
+0.0.0.0 branch-analytics.io
+0.0.0.0 mixpanel.com
+0.0.0.0 amplitude.com
+0.0.0.0 hotjar.com
+0.0.0.0 quantserve.com

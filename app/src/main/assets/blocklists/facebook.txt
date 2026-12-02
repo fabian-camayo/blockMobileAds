@@ -1,0 +1,9 @@
+# Escudo · Facebook (Meta)
+# NO se bloquean graph.facebook.com, b-graph.facebook.com, facebook.com ni fbcdn.net.
+# kind: ad
+0.0.0.0 an.facebook.com
+0.0.0.0 ads.facebook.com
+# kind: tracker
+0.0.0.0 pixel.facebook.com
+0.0.0.0 analytics.facebook.com
+0.0.0.0 connect.facebook.net

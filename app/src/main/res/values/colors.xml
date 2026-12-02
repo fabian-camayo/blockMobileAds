@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superficies: carbón y grafito -->
+    <color name="shield_bg">#0E1116</color>
+    <color name="shield_surface">#161B22</color>
+    <color name="shield_surface_alt">#1F2630</color>
+    <color name="shield_surface_high">#2A2F38</color>
+    <color name="shield_border">#2B323D</color>
+    <color name="shield_border_strong">#363C47</color>
+
+    <!-- Campos de formulario: fondo con contraste sutil sobre la tarjeta -->
+    <color name="shield_input_bg">#1E242E</color>
+    <color name="shield_input_stroke">#323B49</color>
+
+    <!-- Texto -->
+    <color name="shield_text">#E8EAED</color>
+    <color name="shield_text_secondary">#B4BAC4</color>
+    <color name="shield_muted">#8A919C</color>
+
+    <!-- Acento sobrio -->
+    <color name="shield_primary">#5EC8B8</color>
+    <color name="shield_on_primary">#062521</color>
+    <color name="shield_primary_container">#16332F</color>
+    <color name="shield_on_primary_container">#B5EDE4</color>
+
+    <!-- Semáforo -->
+    <color name="shield_ok">#10B981</color>
+    <color name="shield_ok_container">#0F2A22</color>
+    <color name="shield_warn">#F2B544</color>
+    <color name="shield_warn_container">#30261A</color>
+    <color name="shield_bad">#F87171</color>
+    <color name="shield_bad_container">#331D1F</color>
+    <color name="shield_neutral">#7C8797</color>
+
+    <color name="ic_launcher_background">#0E1116</color>
+</resources>

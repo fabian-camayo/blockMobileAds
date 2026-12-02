@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- nota musical (TikTok) (estilo Material Symbols Rounded, dibujado a mano). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,21 C7.8,21 6,19.2 6,17 C6,14.8 7.8,13 10,13 C10.7,13 11.4,13.2 12,13.5 V5 C12,3.9 12.9,3 14,3 H17 C18.1,3 19,3.9 19,5 C19,6.1 18.1,7 17,7 H14 V17 C14,19.2 12.2,21 10,21 Z" />
+</vector>

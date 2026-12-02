@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Escudo</string>
+
+    <!-- Comunes -->
+    <string name="common_cancel">Cancelar</string>
+    <string name="common_save">Guardar</string>
+    <string name="common_remove">Quitar</string>
+    <string name="common_reset">Reiniciar</string>
+    <string name="common_back">Atrás</string>
+    <string name="common_more_options">Más opciones</string>
+    <string name="common_retry">Reintentar</string>
+    <string name="common_continue">Continuar</string>
+
+    <!-- Escudo (pantalla principal) -->
+    <string name="shield_status_on">Protegido</string>
+    <string name="shield_status_off">Pausado</string>
+    <string name="shield_switch">Activar escudo</string>
+    <string name="shield_list_size">%1$s dominios en la lista</string>
+    <string name="shield_load_error">No se pudo leer el estado</string>
+    <string name="shield_vpn_denied">Sin permiso VPN el filtro DNS no puede activarse</string>
+    <string name="shield_vpn_stopped">La VPN se detuvo: otra VPN tomó el control o se revocó el permiso</string>
+    <string name="shield_private_dns_title">DNS privado en modo estricto</string>
+    <string name="shield_private_dns_body">El sistema envía las consultas a %1$s y el filtro DNS no las ve. Cámbialo a «Automático» o «Desactivado».</string>
+    <string name="shield_private_dns_action">Abrir ajustes de red</string>
+    <string name="shield_limit_note">Límite técnico: estas apps sirven parte de sus anuncios desde los mismos servidores que el contenido. El filtro DNS bloquea telemetría y redes publicitarias; los anuncios del feed y de YouTube se omiten o se pasan en pantalla. Escudo no descifra tu tráfico.</string>
+
+    <string name="section_services">Servicios</string>
+    <string name="section_platforms">Plataformas</string>
+    <string name="section_today">Hoy</string>
+
+    <string name="service_vpn">Filtro DNS (VPN local)</string>
+    <string name="service_vpn_desc">Bloquea dominios de anuncios y rastreo en todo el teléfono. Solo el tráfico DNS pasa por la VPN.</string>
+    <string name="service_accessibility">Filtro en pantalla (Accesibilidad)</string>
+    <string name="service_accessibility_desc">Pulsa «Omitir anuncio» en YouTube y pasa las publicaciones patrocinadas.</string>
+    <string name="service_notifications">Notificación del escudo</string>
+    <string name="service_notifications_desc">Muestra que el escudo está activo y la acción Pausar.</string>
+    <string name="status_active">Activo</string>
+    <string name="status_inactive">Inactivo</string>
+    <string name="status_paused">En pausa</string>
+    <string name="action_allow">Permitir</string>
+    <string name="action_vpn_settings">Ajustes VPN</string>
+    <string name="action_enable">Activar</string>
+    <string name="action_open_settings">Abrir ajustes</string>
+
+    <string name="accessibility_disclosure_title">Activar el filtro en pantalla</string>
+    <string name="accessibility_disclosure_body">Escudo usa la API de accesibilidad para leer los textos visibles de YouTube, Instagram, Facebook y TikTok y detectar rótulos como «Publicidad» u «Omitir anuncio». Cuando los encuentra, pulsa el botón o pasa la publicación.\n\nNo guarda, no registra y no envía nada de lo que lee. Solo actúa en esas cuatro apps.\n\nEn la siguiente pantalla busca «Escudo» y actívalo.</string>
+
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_other">Otros (lista general y tus reglas)</string>
+    <string name="platform_today">%1$s bloqueos hoy</string>
+
+    <string name="today_total">Total: %1$s</string>
+
+    <!-- Estadísticas -->
+    <string name="stats_title">Estadísticas</string>
+    <string name="stats_today">Hoy</string>
+    <string name="stats_total">Total</string>
+    <string name="stats_platform_counts">%1$s hoy · %2$s en total</string>
+    <string name="stats_breakdown">Anuncios DNS %1$s · Rastreadores %2$s · En pantalla %3$s</string>
+    <string name="stats_attribution_note">El filtro DNS atribuye cada bloqueo a la lista que contiene el dominio, no a la app que hizo la consulta. «En pantalla» cuenta los anuncios omitidos o pasados por el filtro de accesibilidad.</string>
+    <string name="stats_empty">Aún no hay bloqueos. Activa el escudo y usa tus apps.</string>
+    <string name="stats_reset">Reiniciar estadísticas</string>
+    <string name="stats_reset_confirm_title">¿Reiniciar estadísticas?</string>
+    <string name="stats_reset_confirm_body">Se borran los contadores de hoy y el total. No se puede deshacer.</string>
+    <string name="stats_reset_done">Estadísticas reiniciadas</string>
+
+    <!-- Listas -->
+    <string name="rules_title">Listas</string>
+    <string name="rules_tab_block">Bloquear</string>
+    <string name="rules_tab_allow">Permitir</string>
+    <string name="rules_add">Añadir dominio</string>
+    <string name="rules_domain_hint">Dominio</string>
+    <string name="rules_domain_helper">Ej. ads.ejemplo.com o una URL completa</string>
+    <string name="rules_domain_invalid">Escribe un dominio válido, por ejemplo ads.ejemplo.com</string>
+    <string name="rules_saved">%1$s en la lista %2$s</string>
+    <string name="rules_added_on">Añadido el %1$s</string>
+    <string name="rules_import">Importar archivo (hosts)</string>
+    <string name="rules_import_result">%1$d dominios añadidos, %2$d descartados</string>
+    <string name="rules_import_error">No se pudo leer el archivo. Elige un archivo de texto en formato hosts o con un dominio por línea.</string>
+    <string name="rules_import_too_big">El archivo es demasiado grande (máximo 5 MB o 200 000 líneas).</string>
+    <string name="rules_remove_title">¿Quitar %1$s?</string>
+    <string name="rules_remove_body">El dominio deja de estar en esta lista. Las listas incluidas no cambian.</string>
+    <string name="rules_removed">%1$s quitado</string>
+    <string name="rules_empty_block">No has bloqueado dominios propios. Las listas incluidas siguen activas.</string>
+    <string name="rules_empty_allow">Ningún dominio en la lista blanca. Añade uno si una app deja de funcionar.</string>
+    <string name="rules_load_error">No se pudieron cargar tus listas</string>
+
+    <!-- Notificación y servicios del sistema -->
+    <string name="notif_channel">Escudo activo</string>
+    <string name="notif_title">Escudo activo</string>
+    <string name="notif_text">Filtrando anuncios y rastreadores</string>
+    <string name="notif_pause">Pausar</string>
+    <string name="accessibility_service_label">Escudo · filtro en pantalla</string>
+    <string name="accessibility_service_description">Lee los textos visibles de YouTube, Instagram, Facebook y TikTok para detectar rótulos de anuncio («Publicidad», «Patrocinado», «Omitir anuncio») y pulsar el botón de omitir o pasar la publicación. No guarda, no registra y no envía el contenido de la pantalla. Solo actúa en esas cuatro apps y solo con el escudo activo.</string>
+</resources>

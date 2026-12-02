@@ -1,0 +1,7 @@
+# Escudo · Instagram (Meta)
+# NO se bloquean i.instagram.com, graph.instagram.com, cdninstagram.com ni fbcdn.net: son la API y el contenido.
+# kind: ad
+0.0.0.0 an.facebook.com
+# kind: tracker
+0.0.0.0 pixel.facebook.com
+0.0.0.0 analytics.facebook.com
