@@ -1,0 +1,25 @@
+# Gradle / Android
+.gradle
+build/
+local.properties
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE / editor
+.idea
+*.iml
+.vscode/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
+
+# Firma local de pruebas: nunca al repositorio
+*.jks
+*.keystore
+keystore.properties
