@@ -1,0 +1,22 @@
+# Escudo · TikTok (ByteDance) y red publicitaria Pangle
+# NO se bloquean tiktokv.com, tiktokcdn.com, byteoversea.com (raíz) ni ibytedtos.com: sirven el contenido.
+# kind: ad
+0.0.0.0 ads.tiktok.com
+0.0.0.0 ads-api.tiktok.com
+0.0.0.0 ads-sg.tiktok.com
+0.0.0.0 business-api.tiktok.com
+0.0.0.0 pangle.io
+0.0.0.0 pangleglobal.com
+0.0.0.0 pangolin-sdk-toutiao.com
+0.0.0.0 pangolin-sdk-toutiao-b.com
+0.0.0.0 pangolin16.sgsnssdk.com
+# kind: tracker
+0.0.0.0 analytics.tiktok.com
+0.0.0.0 analytics-sg.tiktok.com
+0.0.0.0 log.tiktokv.com
+0.0.0.0 log-va.tiktokv.com
+0.0.0.0 log.byteoversea.com
+0.0.0.0 mon.byteoversea.com
+0.0.0.0 mon-va.byteoversea.com
+0.0.0.0 mssdk-va.tiktok.com
+0.0.0.0 mcs-va.tiktokv.com

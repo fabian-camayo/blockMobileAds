@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Reenviar al DNS de la red las consultas permitidas. No hay servidor propio. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Seguir la red subyacente (sus servidores DNS) y detectar el DNS privado en modo estricto. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".adapter.ui.ShieldApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Shield">
+
+        <activity
+            android:name=".adapter.ui.ShieldActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".adapter.ui.StatsActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".adapter.ui.RulesActivity" android:exported="false" android:screenOrientation="portrait" />
+
+        <!-- BIND_VPN_SERVICE: solo el sistema puede enlazarse. -->
+        <service
+            android:name=".adapter.vpn.ShieldVpnService"
+            android:exported="false"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON"
+                android:value="true" />
+        </service>
+
+
+        <service
+            android:name=".adapter.accessibility.ShieldAccessibilityService"
+            android:exported="false"
+            android:label="@string/accessibility_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+
+        <!-- Componentes que traen las librerías y la app no usa: menos superficie expuesta. -->
+        <!-- Instalador de perfiles de Play; sin uso en instalación directa. Era el único receptor exportado. -->
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            tools:node="remove" />
+        <!-- Room multiproceso; la app usa un solo proceso. -->
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            tools:node="remove" />
+    </application>
+</manifest>

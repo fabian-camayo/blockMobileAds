@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- red general (estilo Material Symbols Rounded, dibujado a mano). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="?attr/colorControlNormal">
+    <path
+        android:fillColor="@android:color/white"
+        android:fillType="evenOdd"
+        android:pathData="M12,22 C6.5,22 2,17.5 2,12 C2,6.5 6.5,2 12,2 C17.5,2 22,6.5 22,12 C22,17.5 17.5,22 12,22 Z M11,19.9 V18 C9.9,18 9,17.1 9,16 V15 L4.2,10.2 C4.1,10.8 4,11.4 4,12 C4,16.1 7,19.4 11,19.9 Z M17.9,17.4 C19.2,15.9 20,14 20,12 C20,8.6 17.9,5.7 15,4.5 V5 C15,6.1 14.1,7 13,7 H11 V9 C11,9.55 10.55,10 10,10 H8 V12 H14 C14.55,12 15,12.45 15,13 V16 H16 C16.9,16 17.6,16.6 17.9,17.4 Z" />
+</vector>

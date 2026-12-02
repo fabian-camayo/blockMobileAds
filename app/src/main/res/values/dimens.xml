@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_s">8dp</dimen>
+    <dimen name="space_sm">12dp</dimen>
+    <dimen name="space_m">16dp</dimen>
+    <dimen name="space_l">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="screen_gutter">16dp</dimen>
+    <dimen name="touch_min">48dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_radius_small">12dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="chip_radius">8dp</dimen>
+    <dimen name="icon_m">24dp</dimen>
+    <dimen name="icon_tile">40dp</dimen>
+    <dimen name="input_radius">14dp</dimen>
+    <dimen name="input_stroke">1.5dp</dimen>
+    <dimen name="input_stroke_focused">2dp</dimen>
+    <dimen name="list_bottom_padding">96dp</dimen>
+    <dimen name="icon_hero">56dp</dimen>
+</resources>

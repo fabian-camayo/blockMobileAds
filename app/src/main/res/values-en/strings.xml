@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_remove">Remove</string>
+    <string name="common_reset">Reset</string>
+    <string name="common_back">Back</string>
+    <string name="common_more_options">More options</string>
+    <string name="common_retry">Retry</string>
+    <string name="common_continue">Continue</string>
+
+    <!-- Shield (main screen) -->
+    <string name="shield_status_on">Protected</string>
+    <string name="shield_status_off">Paused</string>
+    <string name="shield_switch">Turn on shield</string>
+    <string name="shield_list_size">%1$s domains in the list</string>
+    <string name="shield_load_error">Couldn\'t read the status</string>
+    <string name="shield_vpn_denied">Without VPN permission the DNS filter can\'t start</string>
+    <string name="shield_vpn_stopped">The VPN stopped: another VPN took over or the permission was revoked</string>
+    <string name="shield_private_dns_title">Private DNS in strict mode</string>
+    <string name="shield_private_dns_body">The system sends lookups to %1$s and the DNS filter can\'t see them. Switch it to “Automatic” or “Off”.</string>
+    <string name="shield_private_dns_action">Open network settings</string>
+    <string name="shield_limit_note">Technical limit: these apps serve part of their ads from the same servers as the content. The DNS filter blocks telemetry and ad networks; feed and YouTube ads are skipped or scrolled past on screen. Escudo never decrypts your traffic.</string>
+
+    <string name="section_services">Services</string>
+    <string name="section_platforms">Platforms</string>
+    <string name="section_today">Today</string>
+
+    <string name="service_vpn">DNS filter (local VPN)</string>
+    <string name="service_vpn_desc">Blocks ad and tracking domains across the phone. Only DNS traffic goes through the VPN.</string>
+    <string name="service_accessibility">On-screen filter (Accessibility)</string>
+    <string name="service_accessibility_desc">Taps “Skip ad” on YouTube and scrolls past sponsored posts.</string>
+    <string name="service_notifications">Shield notification</string>
+    <string name="service_notifications_desc">Shows that the shield is on and the Pause action.</string>
+    <string name="status_active">On</string>
+    <string name="status_inactive">Off</string>
+    <string name="status_paused">Paused</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_vpn_settings">VPN settings</string>
+    <string name="action_enable">Turn on</string>
+    <string name="action_open_settings">Open settings</string>
+
+    <string name="accessibility_disclosure_title">Turn on the on-screen filter</string>
+    <string name="accessibility_disclosure_body">Escudo uses the accessibility API to read the visible text of YouTube, Instagram, Facebook and TikTok and spot labels such as “Sponsored” or “Skip ad”. When it finds one, it taps the button or scrolls past the post.\n\nIt doesn\'t store, log or send anything it reads. It only acts in those four apps.\n\nOn the next screen, find “Escudo” and turn it on.</string>
+
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_other">Other (general list and your rules)</string>
+    <string name="platform_today">%1$s blocked today</string>
+
+    <string name="today_total">Total: %1$s</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_today">Today</string>
+    <string name="stats_total">Total</string>
+    <string name="stats_platform_counts">%1$s today · %2$s in total</string>
+    <string name="stats_breakdown">DNS ads %1$s · Trackers %2$s · On screen %3$s</string>
+    <string name="stats_attribution_note">The DNS filter attributes each block to the list that contains the domain, not to the app that made the lookup. “On screen” counts ads skipped or scrolled past by the accessibility filter.</string>
+    <string name="stats_empty">Nothing blocked yet. Turn on the shield and use your apps.</string>
+    <string name="stats_reset">Reset statistics</string>
+    <string name="stats_reset_confirm_title">Reset statistics?</string>
+    <string name="stats_reset_confirm_body">Today\'s and total counters are deleted. This can\'t be undone.</string>
+    <string name="stats_reset_done">Statistics reset</string>
+
+    <!-- Lists -->
+    <string name="rules_title">Lists</string>
+    <string name="rules_tab_block">Block</string>
+    <string name="rules_tab_allow">Allow</string>
+    <string name="rules_add">Add domain</string>
+    <string name="rules_domain_hint">Domain</string>
+    <string name="rules_domain_helper">E.g. ads.example.com or a full URL</string>
+    <string name="rules_domain_invalid">Enter a valid domain, for example ads.example.com</string>
+    <string name="rules_saved">%1$s in the %2$s list</string>
+    <string name="rules_added_on">Added on %1$s</string>
+    <string name="rules_import">Import file (hosts)</string>
+    <string name="rules_import_result">%1$d domains added, %2$d skipped</string>
+    <string name="rules_import_error">Couldn\'t read the file. Pick a text file in hosts format or with one domain per line.</string>
+    <string name="rules_import_too_big">The file is too large (5 MB or 200,000 lines at most).</string>
+    <string name="rules_remove_title">Remove %1$s?</string>
+    <string name="rules_remove_body">The domain leaves this list. Built-in lists don\'t change.</string>
+    <string name="rules_removed">%1$s removed</string>
+    <string name="rules_empty_block">You haven\'t blocked any domains of your own. Built-in lists stay active.</string>
+    <string name="rules_empty_allow">No domains in the allow list. Add one if an app stops working.</string>
+    <string name="rules_load_error">Couldn\'t load your lists</string>
+
+    <!-- Notification and system services -->
+    <string name="notif_channel">Shield on</string>
+    <string name="notif_title">Shield on</string>
+    <string name="notif_text">Filtering ads and trackers</string>
+    <string name="notif_pause">Pause</string>
+    <string name="accessibility_service_label">Escudo · on-screen filter</string>
+    <string name="accessibility_service_description">Reads the visible text of YouTube, Instagram, Facebook and TikTok to spot ad labels (“Sponsored”, “Ad”, “Skip ad”) and tap the skip button or scroll past the post. It doesn\'t store, log or send screen content. It only acts in those four apps and only while the shield is on.</string>
+</resources>
